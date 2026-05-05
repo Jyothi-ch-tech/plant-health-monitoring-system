@@ -55,11 +55,6 @@ python main.py
   "pump": "ON"
 }
 ```
-## output 
-
-    <img width="508" height="372" alt="image" src="https://github.com/user-attachments/assets/3248d06e-6818-4537-af34-c972e7abd591" />
-
----
 
 ## 🎯 Conclusion
 
